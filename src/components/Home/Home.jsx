@@ -1,5 +1,5 @@
 import React from "react";
-import {Link} from 'react-router'
+import { Link } from "react-router";
 
 export default function Home() {
   return (
@@ -33,8 +33,8 @@ export default function Home() {
 
         <div className="absolute inset-0 w-full sm:my-20 sm:pt-1 pt-12 h-full ">
           <img
-            className="w-96"
-            src="https://i.ibb.co/5BCcDYB/Remote2.png"
+            className="w-100"
+            src="https://tse4.mm.bing.net/th/id/OIP.TuQgWSSQqXoaPg16Pp0mjgHaEE?pid=Api&P=0&h=180"
             alt="image1"
           />
         </div>
