@@ -5,7 +5,7 @@ function Footer() {
   return (
     <div>
       <footer className="bg-white border-y">
-        <div className="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div className="mx-auto w-full max-w-7xl p-4 py-6 lg:py-8">
           <div className="md:flex md:justify-between">
             <div className="mb-6 md:mb-0">
               <Link to="/" className="flex items-center">
@@ -41,7 +41,7 @@ function Footer() {
                 <ul className="text-gray-500 font-medium">
                   <li className="mb-4">
                     <a
-                      href="https://github.com/hiteshchoudhary"
+                      href="https://github.com/krisha-3"
                       className="hover:underline"
                       target="_blank"
                       rel="noreferrer"

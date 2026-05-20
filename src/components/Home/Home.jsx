@@ -43,7 +43,7 @@ export default function Home() {
       <div className="grid  place-items-center sm:mt-20">
         <img
           className="sm:w-96 w-48"
-          src="https://i.ibb.co/2M7rtLk/Remote1.png"
+          src="https://static.vecteezy.com/system/resources/previews/019/660/259/original/illustration-icon-3d-orange-web-development-concept-website-coding-page-isolated-on-background-free-vector.jpg"
           alt="image2"
         />
       </div>
